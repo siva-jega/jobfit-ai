@@ -1,0 +1,1317 @@
+{
+ "version": 1,
+ "skills": [
+  {
+   "name": "Python",
+   "category": "language",
+   "aliases": [
+    "python3"
+   ],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "Go",
+   "category": "language",
+   "aliases": [
+    "Golang"
+   ],
+   "case_sensitive": [
+    "Go"
+   ],
+   "not_followed_by": [
+    "to",
+    "ahead",
+    "live",
+    "-to-market"
+   ],
+   "implies": []
+  },
+  {
+   "name": "TypeScript",
+   "category": "language",
+   "aliases": [],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "JavaScript",
+   "category": "language",
+   "aliases": [
+    "ES6"
+   ],
+   "case_sensitive": [
+    "JS"
+   ],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "Java",
+   "category": "language",
+   "aliases": [],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "C++",
+   "category": "language",
+   "aliases": [
+    "cpp"
+   ],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "Rust",
+   "category": "language",
+   "aliases": [],
+   "case_sensitive": [
+    "Rust"
+   ],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "SQL",
+   "category": "language",
+   "aliases": [],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "Bash",
+   "category": "language",
+   "aliases": [
+    "shell scripting",
+    "shell scripts"
+   ],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "PyTorch",
+   "category": "ml_framework",
+   "aliases": [],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "TensorFlow",
+   "category": "ml_framework",
+   "aliases": [],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "Keras",
+   "category": "ml_framework",
+   "aliases": [],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "scikit-learn",
+   "category": "ml_framework",
+   "aliases": [
+    "sklearn",
+    "scikit learn"
+   ],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "XGBoost",
+   "category": "ml_framework",
+   "aliases": [],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "LightGBM",
+   "category": "ml_framework",
+   "aliases": [],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "Hugging Face Transformers",
+   "category": "ml_framework",
+   "aliases": [
+    "Hugging Face",
+    "HuggingFace",
+    "HF Transformers",
+    "transformers library"
+   ],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "pandas",
+   "category": "data_lib",
+   "aliases": [],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "NumPy",
+   "category": "data_lib",
+   "aliases": [],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "spaCy",
+   "category": "nlp_lib",
+   "aliases": [],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "NLTK",
+   "category": "nlp_lib",
+   "aliases": [],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "LangChain",
+   "category": "llm_framework",
+   "aliases": [],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "LangGraph",
+   "category": "llm_framework",
+   "aliases": [],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "LlamaIndex",
+   "category": "llm_framework",
+   "aliases": [
+    "llama-index",
+    "llama index"
+   ],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "DSPy",
+   "category": "llm_framework",
+   "aliases": [],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "CrewAI",
+   "category": "llm_framework",
+   "aliases": [],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "AutoGen",
+   "category": "llm_framework",
+   "aliases": [],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "Semantic Kernel",
+   "category": "llm_framework",
+   "aliases": [],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "OpenAI API",
+   "category": "llm_provider",
+   "aliases": [
+    "OpenAI",
+    "GPT-4",
+    "GPT-4o",
+    "GPT-5",
+    "ChatGPT API"
+   ],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "Anthropic Claude",
+   "category": "llm_provider",
+   "aliases": [
+    "Anthropic",
+    "Claude API"
+   ],
+   "case_sensitive": [
+    "Claude"
+   ],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "Google Gemini",
+   "category": "llm_provider",
+   "aliases": [],
+   "case_sensitive": [
+    "Gemini"
+   ],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "AWS Bedrock",
+   "category": "llm_provider",
+   "aliases": [
+    "Amazon Bedrock"
+   ],
+   "case_sensitive": [
+    "Bedrock"
+   ],
+   "not_followed_by": [],
+   "implies": [
+    "AWS"
+   ]
+  },
+  {
+   "name": "Azure OpenAI",
+   "category": "llm_provider",
+   "aliases": [],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": [
+    "Azure"
+   ]
+  },
+  {
+   "name": "Vertex AI",
+   "category": "llm_provider",
+   "aliases": [],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": [
+    "GCP"
+   ]
+  },
+  {
+   "name": "Ollama",
+   "category": "llm_serving",
+   "aliases": [],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "vLLM",
+   "category": "llm_serving",
+   "aliases": [],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "Amazon SageMaker",
+   "category": "ml_platform",
+   "aliases": [
+    "SageMaker"
+   ],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": [
+    "AWS"
+   ]
+  },
+  {
+   "name": "Large Language Models",
+   "category": "ai_concept",
+   "aliases": [
+    "large language model",
+    "large language models"
+   ],
+   "case_sensitive": [
+    "LLM",
+    "LLMs"
+   ],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "Retrieval-Augmented Generation",
+   "category": "ai_concept",
+   "aliases": [
+    "retrieval augmented generation",
+    "retrieval-augmented"
+   ],
+   "case_sensitive": [
+    "RAG"
+   ],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "AI Agents",
+   "category": "ai_concept",
+   "aliases": [
+    "AI agents",
+    "AI agent",
+    "LLM agents",
+    "agentic",
+    "multi-agent",
+    "autonomous agents",
+    "agent orchestration",
+    "agent workflows"
+   ],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "Prompt Engineering",
+   "category": "ai_concept",
+   "aliases": [
+    "prompt design",
+    "prompt templates",
+    "prompting"
+   ],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "Fine-tuning",
+   "category": "ai_concept",
+   "aliases": [
+    "fine tuning",
+    "finetuning",
+    "fine-tune",
+    "fine-tuned",
+    "fine tune",
+    "PEFT"
+   ],
+   "case_sensitive": [
+    "LoRA",
+    "QLoRA"
+   ],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "LLM Evaluation",
+   "category": "ai_concept",
+   "aliases": [
+    "LLM evaluation",
+    "evals",
+    "LLM-as-judge",
+    "LLM-as-a-judge",
+    "LLM as a judge",
+    "eval harness",
+    "evaluation harness",
+    "golden dataset",
+    "golden datasets"
+   ],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "Embeddings",
+   "category": "ai_concept",
+   "aliases": [
+    "embedding",
+    "vector embeddings",
+    "text embeddings",
+    "embedding model",
+    "embedding models",
+    "sentence-transformers",
+    "sentence transformers"
+   ],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "Semantic Search",
+   "category": "ai_concept",
+   "aliases": [
+    "vector search",
+    "similarity search"
+   ],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "Hybrid Search",
+   "category": "ai_concept",
+   "aliases": [
+    "hybrid retrieval",
+    "dense and sparse",
+    "dense + sparse"
+   ],
+   "case_sensitive": [
+    "BM25"
+   ],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "Reranking",
+   "category": "ai_concept",
+   "aliases": [
+    "re-ranking",
+    "reranker",
+    "rerank",
+    "cross-encoder"
+   ],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "Function Calling",
+   "category": "ai_concept",
+   "aliases": [
+    "tool calling",
+    "tool use",
+    "function-calling",
+    "tool-calling"
+   ],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "Structured Outputs",
+   "category": "ai_concept",
+   "aliases": [
+    "structured output",
+    "JSON mode",
+    "JSON schema"
+   ],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "Guardrails",
+   "category": "ai_concept",
+   "aliases": [
+    "guard rails"
+   ],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "Model Context Protocol",
+   "category": "ai_concept",
+   "aliases": [
+    "MCP server",
+    "MCP servers"
+   ],
+   "case_sensitive": [
+    "MCP"
+   ],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "Machine Learning",
+   "category": "ml_concept",
+   "aliases": [],
+   "case_sensitive": [
+    "ML"
+   ],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "Deep Learning",
+   "category": "ml_concept",
+   "aliases": [
+    "neural networks",
+    "neural network"
+   ],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "NLP",
+   "category": "ml_concept",
+   "aliases": [
+    "natural language processing"
+   ],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "Computer Vision",
+   "category": "ml_concept",
+   "aliases": [
+    "image classification",
+    "object detection"
+   ],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "Speech-to-Text",
+   "category": "ml_concept",
+   "aliases": [
+    "speech to text",
+    "speech recognition"
+   ],
+   "case_sensitive": [
+    "ASR",
+    "STT",
+    "Whisper"
+   ],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "Text-to-Speech",
+   "category": "ml_concept",
+   "aliases": [
+    "text to speech",
+    "speech synthesis"
+   ],
+   "case_sensitive": [
+    "TTS"
+   ],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "MLOps",
+   "category": "ml_concept",
+   "aliases": [
+    "LLMOps",
+    "ML Ops",
+    "model serving",
+    "model deployment"
+   ],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "A/B Testing",
+   "category": "ml_concept",
+   "aliases": [
+    "A/B tests",
+    "A/B test",
+    "AB testing",
+    "split testing"
+   ],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "Statistics",
+   "category": "ml_concept",
+   "aliases": [
+    "statistical analysis",
+    "hypothesis testing"
+   ],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "LangSmith",
+   "category": "llm_observability",
+   "aliases": [],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "Langfuse",
+   "category": "llm_observability",
+   "aliases": [],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "RAGAS",
+   "category": "llm_observability",
+   "aliases": [
+    "Ragas"
+   ],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "Weights & Biases",
+   "category": "llm_observability",
+   "aliases": [
+    "Weights and Biases",
+    "wandb"
+   ],
+   "case_sensitive": [
+    "W&B"
+   ],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "MLflow",
+   "category": "llm_observability",
+   "aliases": [],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "OpenTelemetry",
+   "category": "observability",
+   "aliases": [
+    "otel"
+   ],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "Prometheus",
+   "category": "observability",
+   "aliases": [],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "Grafana",
+   "category": "observability",
+   "aliases": [],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "Sentry",
+   "category": "observability",
+   "aliases": [],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "Datadog",
+   "category": "observability",
+   "aliases": [],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "CloudWatch",
+   "category": "observability",
+   "aliases": [],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": [
+    "AWS"
+   ]
+  },
+  {
+   "name": "Pinecone",
+   "category": "vector_db",
+   "aliases": [],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "Milvus",
+   "category": "vector_db",
+   "aliases": [
+    "Zilliz"
+   ],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "pgvector",
+   "category": "vector_db",
+   "aliases": [],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": [
+    "PostgreSQL"
+   ]
+  },
+  {
+   "name": "FAISS",
+   "category": "vector_db",
+   "aliases": [],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "Chroma",
+   "category": "vector_db",
+   "aliases": [
+    "ChromaDB"
+   ],
+   "case_sensitive": [
+    "Chroma"
+   ],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "Weaviate",
+   "category": "vector_db",
+   "aliases": [],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "Qdrant",
+   "category": "vector_db",
+   "aliases": [],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "Elasticsearch",
+   "category": "vector_db",
+   "aliases": [
+    "Elastic Search"
+   ],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "OpenSearch",
+   "category": "vector_db",
+   "aliases": [],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "PostgreSQL",
+   "category": "database",
+   "aliases": [
+    "Postgres",
+    "psql"
+   ],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "MySQL",
+   "category": "database",
+   "aliases": [],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "MongoDB",
+   "category": "database",
+   "aliases": [],
+   "case_sensitive": [
+    "Mongo"
+   ],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "Redis",
+   "category": "database",
+   "aliases": [],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "DynamoDB",
+   "category": "database",
+   "aliases": [],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": [
+    "AWS"
+   ]
+  },
+  {
+   "name": "Snowflake",
+   "category": "database",
+   "aliases": [],
+   "case_sensitive": [
+    "Snowflake"
+   ],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "SQLite",
+   "category": "database",
+   "aliases": [],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "Cassandra",
+   "category": "database",
+   "aliases": [],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "BigQuery",
+   "category": "database",
+   "aliases": [],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": [
+    "GCP"
+   ]
+  },
+  {
+   "name": "AWS",
+   "category": "cloud",
+   "aliases": [
+    "Amazon Web Services"
+   ],
+   "case_sensitive": [
+    "AWS"
+   ],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "GCP",
+   "category": "cloud",
+   "aliases": [
+    "Google Cloud",
+    "Google Cloud Platform"
+   ],
+   "case_sensitive": [
+    "GCP"
+   ],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "Azure",
+   "category": "cloud",
+   "aliases": [
+    "Microsoft Azure"
+   ],
+   "case_sensitive": [
+    "Azure"
+   ],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "AWS Lambda",
+   "category": "cloud_service",
+   "aliases": [
+    "Amazon Lambda",
+    "Lambda functions"
+   ],
+   "case_sensitive": [
+    "Lambda"
+   ],
+   "not_followed_by": [],
+   "implies": [
+    "AWS"
+   ]
+  },
+  {
+   "name": "Amazon S3",
+   "category": "cloud_service",
+   "aliases": [],
+   "case_sensitive": [
+    "S3"
+   ],
+   "not_followed_by": [],
+   "implies": [
+    "AWS"
+   ]
+  },
+  {
+   "name": "Docker",
+   "category": "devops",
+   "aliases": [],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "Kubernetes",
+   "category": "devops",
+   "aliases": [
+    "k8s"
+   ],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "Terraform",
+   "category": "devops",
+   "aliases": [],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "CI/CD",
+   "category": "devops",
+   "aliases": [
+    "CI-CD",
+    "continuous integration",
+    "continuous delivery",
+    "continuous deployment"
+   ],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "GitHub Actions",
+   "category": "devops",
+   "aliases": [],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "Helm",
+   "category": "devops",
+   "aliases": [
+    "Helm charts"
+   ],
+   "case_sensitive": [
+    "Helm"
+   ],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "Ansible",
+   "category": "devops",
+   "aliases": [],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "Linux",
+   "category": "devops",
+   "aliases": [],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "Git",
+   "category": "devops",
+   "aliases": [],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "Apache Kafka",
+   "category": "messaging",
+   "aliases": [
+    "Kafka"
+   ],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "Amazon SQS",
+   "category": "messaging",
+   "aliases": [],
+   "case_sensitive": [
+    "SQS"
+   ],
+   "not_followed_by": [],
+   "implies": [
+    "AWS"
+   ]
+  },
+  {
+   "name": "RabbitMQ",
+   "category": "messaging",
+   "aliases": [],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "Celery",
+   "category": "messaging",
+   "aliases": [],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "Apache Spark",
+   "category": "data_platform",
+   "aliases": [
+    "PySpark"
+   ],
+   "case_sensitive": [
+    "Spark"
+   ],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "Airflow",
+   "category": "data_platform",
+   "aliases": [
+    "Apache Airflow"
+   ],
+   "case_sensitive": [
+    "Airflow"
+   ],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "Databricks",
+   "category": "data_platform",
+   "aliases": [],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "dbt",
+   "category": "data_platform",
+   "aliases": [],
+   "case_sensitive": [
+    "dbt"
+   ],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "ETL",
+   "category": "data_platform",
+   "aliases": [
+    "data pipelines",
+    "data pipeline"
+   ],
+   "case_sensitive": [
+    "ETL",
+    "ELT"
+   ],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "FastAPI",
+   "category": "web_framework",
+   "aliases": [],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "Flask",
+   "category": "web_framework",
+   "aliases": [],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "Django",
+   "category": "web_framework",
+   "aliases": [],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "Node.js",
+   "category": "web_framework",
+   "aliases": [
+    "NodeJS",
+    "Node JS"
+   ],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "Express.js",
+   "category": "web_framework",
+   "aliases": [
+    "ExpressJS"
+   ],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "REST APIs",
+   "category": "api",
+   "aliases": [
+    "RESTful",
+    "REST API",
+    "REST APIs"
+   ],
+   "case_sensitive": [
+    "REST"
+   ],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "GraphQL",
+   "category": "api",
+   "aliases": [],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "gRPC",
+   "category": "api",
+   "aliases": [],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "WebSockets",
+   "category": "api",
+   "aliases": [
+    "WebSocket"
+   ],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "Microservices",
+   "category": "architecture",
+   "aliases": [
+    "microservice",
+    "micro-services"
+   ],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "Distributed Systems",
+   "category": "architecture",
+   "aliases": [
+    "distributed computing"
+   ],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "System Design",
+   "category": "architecture",
+   "aliases": [
+    "systems design"
+   ],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "React",
+   "category": "frontend",
+   "aliases": [
+    "React.js",
+    "ReactJS"
+   ],
+   "case_sensitive": [
+    "React"
+   ],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "Next.js",
+   "category": "frontend",
+   "aliases": [
+    "NextJS"
+   ],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "pytest",
+   "category": "testing",
+   "aliases": [],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  },
+  {
+   "name": "Unit Testing",
+   "category": "testing",
+   "aliases": [
+    "unit tests",
+    "unit test"
+   ],
+   "case_sensitive": [],
+   "not_followed_by": [],
+   "implies": []
+  }
+ ]
+}

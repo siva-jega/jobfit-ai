@@ -1,0 +1,45 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "jobfit"
+version = "0.1.0"
+description = "Resume-to-job skill matching: grounded LLM extraction, explainable scoring, evals and an MCP server"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+authors = [{ name = "Sivakumar Jegatheesan" }]
+dependencies = [
+  "fastapi>=0.115",
+  "uvicorn[standard]>=0.30",
+  "pydantic>=2.7",
+  "rapidfuzz>=3.9",
+  "scikit-learn>=1.5",
+  "numpy>=1.26",
+  "pypdf>=4.0",
+  "python-docx>=1.1",
+  "openai>=1.40",
+  "mcp>=2.3",
+]
+
+[project.optional-dependencies]
+embeddings = ["fastembed>=0.4"]
+dev = ["pytest>=8", "httpx>=0.27", "ruff>=0.6"]
+
+[project.scripts]
+jobfit = "jobfit.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/jobfit"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
