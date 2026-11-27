@@ -1,0 +1,48 @@
+{"id": "x01", "text": "Built a RAG chatbot over internal docs using LangChain, OpenAI GPT-4o and Pinecone; evaluated answers with RAGAS faithfulness.", "gold": ["LangChain", "OpenAI API", "Pinecone", "RAGAS", "Retrieval-Augmented Generation"]}
+{"id": "x02", "text": "Requirements: 3+ years of Python; experience with large language models, prompt engineering and function calling. Nice to have: LangGraph, MCP.", "gold": ["Function Calling", "LangGraph", "Large Language Models", "Model Context Protocol", "Prompt Engineering", "Python"]}
+{"id": "x03", "text": "Deployed microservices on k8s with Helm charts and GitHub Actions CI/CD; services written in Golang and backed by Postgres.", "gold": ["CI/CD", "GitHub Actions", "Go", "Helm", "Kubernetes", "Microservices", "PostgreSQL"]}
+{"id": "x04", "text": "We go to market fast, spark creativity across teams, and our support agents rest easy knowing the team will react quickly to feedback.", "gold": []}
+{"id": "x05", "text": "Fine-tuned Llama 3 8B with QLoRA (PEFT) on 12k support tickets using PyTorch and Hugging Face Transformers; tracked runs in Weights & Biases.", "gold": ["Fine-tuning", "Hugging Face Transformers", "PyTorch", "Weights & Biases"]}
+{"id": "x06", "text": "Set up LLM-as-judge evals with a golden dataset of 200 questions and traced every run in LangSmith.", "gold": ["LLM Evaluation", "LangSmith", "Large Language Models"]}
+{"id": "x07", "text": "Streamed events through Apache Kafka into Snowflake; orchestrated ETL jobs with Airflow and transformed models in dbt.", "gold": ["Airflow", "Apache Kafka", "ETL", "Snowflake", "dbt"]}
+{"id": "x08", "text": "Kubernets, Postgress and Tensorflow experience required.", "gold": ["Kubernetes", "PostgreSQL", "TensorFlow"]}
+{"id": "x09", "text": "Built a voice assistant: Whisper speech recognition, GPT-4o for reasoning, and text-to-speech playback over WebSockets, served with FastAPI.", "gold": ["FastAPI", "OpenAI API", "Speech-to-Text", "Text-to-Speech", "WebSockets"]}
+{"id": "x10", "text": "Hybrid search (BM25 + dense vectors) on Milvus with Cohere reranking; embeddings from sentence-transformers.", "gold": ["Embeddings", "Hybrid Search", "Milvus", "Reranking"]}
+{"id": "x11", "text": "Agentic workflows with tool calling and human-in-the-loop approvals, built on LangGraph with Postgres checkpointing.", "gold": ["AI Agents", "Function Calling", "LangGraph", "PostgreSQL"]}
+{"id": "x12", "text": "Experience with AWS (Lambda, S3, SQS, Bedrock) and Terraform.", "gold": ["AWS", "AWS Bedrock", "AWS Lambda", "Amazon S3", "Amazon SQS", "Terraform"]}
+{"id": "x13", "text": "Strong statistics background; designed A/B tests for ranking models and analysed results in pandas and NumPy.", "gold": ["A/B Testing", "NumPy", "Statistics", "pandas"]}
+{"id": "x14", "text": "Frontend in React and Next.js with TypeScript; REST and GraphQL APIs on Node.js/Express.js.", "gold": ["Express.js", "GraphQL", "Next.js", "Node.js", "REST APIs", "React", "TypeScript"]}
+{"id": "x15", "text": "Trained XGBoost and scikit-learn models for churn prediction; served them via Flask behind Nginx.", "gold": ["Flask", "XGBoost", "scikit-learn"]}
+{"id": "x16", "text": "Exposed internal tools to Claude through an MCP server; added guardrails and structured outputs (JSON schema) to the assistant.", "gold": ["Anthropic Claude", "Guardrails", "Model Context Protocol", "Structured Outputs"]}
+{"id": "x17", "text": "Observability with OpenTelemetry, Prometheus and Grafana dashboards; errors routed to Sentry.", "gold": ["Grafana", "OpenTelemetry", "Prometheus", "Sentry"]}
+{"id": "x18", "text": "Deep learning for computer vision: object detection models in PyTorch, exported to ONNX.", "gold": ["Computer Vision", "Deep Learning", "PyTorch"]}
+{"id": "x19", "text": "NLP pipelines with spaCy and NLTK for named-entity recognition.", "gold": ["NLP", "NLTK", "spaCy"]}
+{"id": "x20", "text": "Local inference with Ollama and vLLM; quantized models served on a single GPU.", "gold": ["Ollama", "vLLM"]}
+{"id": "x21", "text": "Data scientist with ML experience in R and SQL; dashboards in Tableau.", "gold": ["Machine Learning", "SQL"]}
+{"id": "x22", "text": "Semantic search over the product catalog using pgvector and OpenAI embeddings.", "gold": ["Embeddings", "OpenAI API", "PostgreSQL", "Semantic Search", "pgvector"]}
+{"id": "x23", "text": "MLOps: model serving on SageMaker, experiment tracking in MLflow, Docker images built in GitHub Actions.", "gold": ["AWS", "Amazon SageMaker", "Docker", "GitHub Actions", "MLOps", "MLflow"]}
+{"id": "x24", "text": "Java and Spring Boot services, plus some C++ for latency-critical paths; Redis for caching.", "gold": ["C++", "Java", "Redis"]}
+{"id": "x25", "text": "Built multi-agent systems with CrewAI and AutoGen and inspected traces in Langfuse.", "gold": ["AI Agents", "AutoGen", "CrewAI", "Langfuse"]}
+{"id": "x26", "text": "Azure OpenAI and Vertex AI experience required; Google Gemini is a plus.", "gold": ["Azure", "Azure OpenAI", "GCP", "Google Gemini", "Vertex AI"]}
+{"id": "x27", "text": "Comfortable with distributed systems and system design; strong in Rust and Go.", "gold": ["Distributed Systems", "Go", "Rust", "System Design"]}
+{"id": "x28", "text": "Wrote unit tests with pytest; Linux, Bash and Git every day.", "gold": ["Bash", "Git", "Linux", "Unit Testing", "pytest"]}
+{"id": "x29", "text": "Indexed documents in Elasticsearch and Qdrant, and compared FAISS for offline recall.", "gold": ["Elasticsearch", "FAISS", "Qdrant"]}
+{"id": "x30", "text": "Retrieval-augmented generation with LlamaIndex and Chroma; prompt templates versioned in Git.", "gold": ["Chroma", "Git", "LlamaIndex", "Prompt Engineering", "Retrieval-Augmented Generation"]}
+{"id": "x31", "text": "PySpark jobs on Databricks writing to BigQuery.", "gold": ["Apache Spark", "BigQuery", "Databricks", "GCP"]}
+{"id": "x32", "text": "Designed MongoDB and DynamoDB data models; message queues on RabbitMQ with Celery workers.", "gold": ["AWS", "Celery", "DynamoDB", "MongoDB", "RabbitMQ"]}
+{"id": "x33", "text": "Our CEO leads from the helm while the team rests; lambda calculus enthusiasts welcome.", "gold": []}
+{"id": "x34", "text": "Keras and TensorFlow for text classification; transformer fine tuning with LoRA adapters.", "gold": ["Fine-tuning", "Keras", "TensorFlow"]}
+{"id": "x35", "text": "gRPC services in Go communicate via Kafka and are deployed on GCP with Kubernetes.", "gold": ["Apache Kafka", "GCP", "Go", "Kubernetes", "gRPC"]}
+{"id": "x36", "text": "Speech synthesis (TTS) and ASR pipelines for a call-center bot built with Python and Django.", "gold": ["Django", "Python", "Speech-to-Text", "Text-to-Speech"]}
+{"id": "x37", "text": "Experience with Datadog, CloudWatch and incident response on AWS.", "gold": ["AWS", "CloudWatch", "Datadog"]}
+{"id": "x38", "text": "Built LLM apps with DSPy and Semantic Kernel, cutting cost with prompt caching.", "gold": ["DSPy", "Large Language Models", "Semantic Kernel"]}
+{"id": "x39", "text": "No Scala here: we use JavaScript (ES6) and SQLite for the prototype.", "gold": ["JavaScript", "SQLite"]}
+{"id": "x40", "text": "Implemented neural networks from scratch in NumPy before moving to PyTorch Lightning.", "gold": ["Deep Learning", "NumPy", "PyTorch"]}
+{"id": "x41", "text": "Worked on retrieval pipelines: chunking PDFs, embedding them with OpenAI text-embedding-3-small, and storing vectors in Weaviate; answers cite sources.", "gold": ["Embeddings", "OpenAI API", "Weaviate"]}
+{"id": "x42", "text": "Containerised the service with Docker Compose and shipped it to Amazon ECS via a Jenkins pipeline.", "gold": ["AWS", "Docker"]}
+{"id": "x43", "text": "Comfortable reading papers on transformers and diffusion models; prototyped in JAX.", "gold": []}
+{"id": "x44", "text": "Built dashboards in Grafana on top of Postgres and wrote ETL in Python.", "gold": ["ETL", "Grafana", "PostgreSQL", "Python"]}
+{"id": "x45", "text": "Used the Claude API and GPT-4 behind a router that falls back between providers; responses validated against a JSON schema.", "gold": ["Anthropic Claude", "OpenAI API", "Structured Outputs"]}
+{"id": "x46", "text": "Kafka Streams? No - we used Amazon Kinesis and Lambda functions for the event pipeline.", "gold": ["AWS", "AWS Lambda"]}
+{"id": "x47", "text": "Scheduled jobs with cron, wrote shell scripts and maintained Ansible playbooks on Ubuntu servers.", "gold": ["Ansible", "Bash", "Linux"]}
+{"id": "x48", "text": "Taught a workshop on statistics for ML engineers.", "gold": ["Machine Learning", "Statistics"]}

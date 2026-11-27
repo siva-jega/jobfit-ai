@@ -1,0 +1,630 @@
+{
+  "extraction": {
+    "dev": [
+      {
+        "extractor": "dictionary",
+        "docs": 48,
+        "precision": 0.976,
+        "recall": 0.691,
+        "f1": 0.809,
+        "false_positives_on_negatives": 3,
+        "mean_latency_ms": 0.31,
+        "hallucination_rate": null,
+        "errors": [
+          {
+            "id": "x01",
+            "false_pos": [],
+            "false_neg": [
+              "OpenAI API",
+              "Retrieval-Augmented Generation"
+            ]
+          },
+          {
+            "id": "x02",
+            "false_pos": [],
+            "false_neg": [
+              "Model Context Protocol"
+            ]
+          },
+          {
+            "id": "x03",
+            "false_pos": [],
+            "false_neg": [
+              "Go",
+              "Kubernetes",
+              "PostgreSQL"
+            ]
+          },
+          {
+            "id": "x04",
+            "false_pos": [
+              "Go",
+              "React"
+            ],
+            "false_neg": []
+          },
+          {
+            "id": "x05",
+            "false_pos": [],
+            "false_neg": [
+              "Fine-tuning"
+            ]
+          },
+          {
+            "id": "x06",
+            "false_pos": [],
+            "false_neg": [
+              "LLM Evaluation",
+              "Large Language Models"
+            ]
+          },
+          {
+            "id": "x08",
+            "false_pos": [],
+            "false_neg": [
+              "Kubernetes",
+              "PostgreSQL"
+            ]
+          },
+          {
+            "id": "x09",
+            "false_pos": [],
+            "false_neg": [
+              "OpenAI API",
+              "Speech-to-Text"
+            ]
+          },
+          {
+            "id": "x11",
+            "false_pos": [],
+            "false_neg": [
+              "AI Agents",
+              "Function Calling",
+              "PostgreSQL"
+            ]
+          },
+          {
+            "id": "x12",
+            "false_pos": [],
+            "false_neg": [
+              "AWS Bedrock",
+              "AWS Lambda",
+              "Amazon S3",
+              "Amazon SQS"
+            ]
+          },
+          {
+            "id": "x13",
+            "false_pos": [],
+            "false_neg": [
+              "A/B Testing"
+            ]
+          },
+          {
+            "id": "x14",
+            "false_pos": [],
+            "false_neg": [
+              "REST APIs"
+            ]
+          },
+          {
+            "id": "x16",
+            "false_pos": [],
+            "false_neg": [
+              "Anthropic Claude",
+              "Model Context Protocol"
+            ]
+          },
+          {
+            "id": "x21",
+            "false_pos": [],
+            "false_neg": [
+              "Machine Learning"
+            ]
+          },
+          {
+            "id": "x22",
+            "false_pos": [],
+            "false_neg": [
+              "OpenAI API",
+              "PostgreSQL"
+            ]
+          },
+          {
+            "id": "x23",
+            "false_pos": [],
+            "false_neg": [
+              "AWS",
+              "Amazon SageMaker"
+            ]
+          },
+          {
+            "id": "x25",
+            "false_pos": [],
+            "false_neg": [
+              "AI Agents"
+            ]
+          },
+          {
+            "id": "x26",
+            "false_pos": [],
+            "false_neg": [
+              "GCP"
+            ]
+          },
+          {
+            "id": "x28",
+            "false_pos": [],
+            "false_neg": [
+              "Unit Testing"
+            ]
+          },
+          {
+            "id": "x30",
+            "false_pos": [],
+            "false_neg": [
+              "Prompt Engineering"
+            ]
+          },
+          {
+            "id": "x31",
+            "false_pos": [],
+            "false_neg": [
+              "Apache Spark",
+              "GCP"
+            ]
+          },
+          {
+            "id": "x32",
+            "false_pos": [],
+            "false_neg": [
+              "AWS"
+            ]
+          },
+          {
+            "id": "x33",
+            "false_pos": [
+              "Helm"
+            ],
+            "false_neg": []
+          },
+          {
+            "id": "x34",
+            "false_pos": [],
+            "false_neg": [
+              "Fine-tuning"
+            ]
+          },
+          {
+            "id": "x35",
+            "false_pos": [],
+            "false_neg": [
+              "Apache Kafka"
+            ]
+          },
+          {
+            "id": "x36",
+            "false_pos": [],
+            "false_neg": [
+              "Speech-to-Text",
+              "Text-to-Speech"
+            ]
+          },
+          {
+            "id": "x38",
+            "false_pos": [],
+            "false_neg": [
+              "Large Language Models"
+            ]
+          },
+          {
+            "id": "x40",
+            "false_pos": [],
+            "false_neg": [
+              "Deep Learning"
+            ]
+          },
+          {
+            "id": "x41",
+            "false_pos": [],
+            "false_neg": [
+              "Embeddings",
+              "OpenAI API"
+            ]
+          },
+          {
+            "id": "x42",
+            "false_pos": [],
+            "false_neg": [
+              "AWS"
+            ]
+          },
+          {
+            "id": "x44",
+            "false_pos": [],
+            "false_neg": [
+              "PostgreSQL"
+            ]
+          },
+          {
+            "id": "x45",
+            "false_pos": [],
+            "false_neg": [
+              "Anthropic Claude",
+              "OpenAI API",
+              "Structured Outputs"
+            ]
+          },
+          {
+            "id": "x46",
+            "false_pos": [],
+            "false_neg": [
+              "AWS",
+              "AWS Lambda"
+            ]
+          },
+          {
+            "id": "x47",
+            "false_pos": [],
+            "false_neg": [
+              "Bash",
+              "Linux"
+            ]
+          },
+          {
+            "id": "x48",
+            "false_pos": [],
+            "false_neg": [
+              "Machine Learning"
+            ]
+          }
+        ]
+      },
+      {
+        "extractor": "lexical",
+        "docs": 48,
+        "precision": 0.989,
+        "recall": 0.989,
+        "f1": 0.989,
+        "false_positives_on_negatives": 0,
+        "mean_latency_ms": 0.57,
+        "hallucination_rate": null,
+        "errors": [
+          {
+            "id": "x26",
+            "false_pos": [
+              "OpenAI API"
+            ],
+            "false_neg": []
+          },
+          {
+            "id": "x42",
+            "false_pos": [],
+            "false_neg": [
+              "AWS"
+            ]
+          },
+          {
+            "id": "x46",
+            "false_pos": [
+              "Apache Kafka"
+            ],
+            "false_neg": []
+          },
+          {
+            "id": "x47",
+            "false_pos": [],
+            "false_neg": [
+              "Linux"
+            ]
+          }
+        ]
+      }
+    ],
+    "holdout": [
+      {
+        "extractor": "dictionary",
+        "docs": 30,
+        "precision": 0.914,
+        "recall": 0.464,
+        "f1": 0.615,
+        "false_positives_on_negatives": 3,
+        "mean_latency_ms": 0.17,
+        "hallucination_rate": null,
+        "errors": [
+          {
+            "id": "h01",
+            "false_pos": [],
+            "false_neg": [
+              "LLM Evaluation",
+              "OpenAI API"
+            ]
+          },
+          {
+            "id": "h02",
+            "false_pos": [],
+            "false_neg": [
+              "AWS",
+              "GCP",
+              "Kubernetes"
+            ]
+          },
+          {
+            "id": "h03",
+            "false_pos": [],
+            "false_neg": [
+              "Fine-tuning",
+              "Hugging Face Transformers"
+            ]
+          },
+          {
+            "id": "h04",
+            "false_pos": [],
+            "false_neg": [
+              "PostgreSQL"
+            ]
+          },
+          {
+            "id": "h05",
+            "false_pos": [],
+            "false_neg": [
+              "AI Agents",
+              "Function Calling"
+            ]
+          },
+          {
+            "id": "h07",
+            "false_pos": [
+              "React"
+            ],
+            "false_neg": []
+          },
+          {
+            "id": "h08",
+            "false_pos": [],
+            "false_neg": [
+              "JavaScript",
+              "TypeScript"
+            ]
+          },
+          {
+            "id": "h10",
+            "false_pos": [],
+            "false_neg": [
+              "GitHub Actions"
+            ]
+          },
+          {
+            "id": "h11",
+            "false_pos": [],
+            "false_neg": [
+              "Apache Kafka"
+            ]
+          },
+          {
+            "id": "h12",
+            "false_pos": [],
+            "false_neg": [
+              "AWS",
+              "Amazon S3"
+            ]
+          },
+          {
+            "id": "h13",
+            "false_pos": [],
+            "false_neg": [
+              "Semantic Search"
+            ]
+          },
+          {
+            "id": "h14",
+            "false_pos": [],
+            "false_neg": [
+              "Apache Spark",
+              "ETL"
+            ]
+          },
+          {
+            "id": "h15",
+            "false_pos": [],
+            "false_neg": [
+              "Large Language Models",
+              "Prompt Engineering"
+            ]
+          },
+          {
+            "id": "h17",
+            "false_pos": [],
+            "false_neg": [
+              "Machine Learning"
+            ]
+          },
+          {
+            "id": "h18",
+            "false_pos": [
+              "Go",
+              "React"
+            ],
+            "false_neg": []
+          },
+          {
+            "id": "h19",
+            "false_pos": [],
+            "false_neg": [
+              "PostgreSQL"
+            ]
+          },
+          {
+            "id": "h20",
+            "false_pos": [],
+            "false_neg": [
+              "Speech-to-Text",
+              "Text-to-Speech"
+            ]
+          },
+          {
+            "id": "h21",
+            "false_pos": [],
+            "false_neg": [
+              "Anthropic Claude",
+              "Model Context Protocol"
+            ]
+          },
+          {
+            "id": "h24",
+            "false_pos": [],
+            "false_neg": [
+              "AWS",
+              "Amazon SQS"
+            ]
+          },
+          {
+            "id": "h25",
+            "false_pos": [],
+            "false_neg": [
+              "LLM Evaluation",
+              "Reranking",
+              "Retrieval-Augmented Generation"
+            ]
+          },
+          {
+            "id": "h27",
+            "false_pos": [],
+            "false_neg": [
+              "Express.js",
+              "Node.js"
+            ]
+          },
+          {
+            "id": "h29",
+            "false_pos": [],
+            "false_neg": [
+              "A/B Testing",
+              "Statistics"
+            ]
+          },
+          {
+            "id": "h30",
+            "false_pos": [],
+            "false_neg": [
+              "AWS"
+            ]
+          }
+        ]
+      },
+      {
+        "extractor": "lexical",
+        "docs": 30,
+        "precision": 0.964,
+        "recall": 0.783,
+        "f1": 0.864,
+        "false_positives_on_negatives": 1,
+        "mean_latency_ms": 0.64,
+        "hallucination_rate": null,
+        "errors": [
+          {
+            "id": "h01",
+            "false_pos": [],
+            "false_neg": [
+              "LLM Evaluation",
+              "OpenAI API"
+            ]
+          },
+          {
+            "id": "h02",
+            "false_pos": [],
+            "false_neg": [
+              "AWS",
+              "GCP",
+              "Kubernetes"
+            ]
+          },
+          {
+            "id": "h05",
+            "false_pos": [],
+            "false_neg": [
+              "AI Agents"
+            ]
+          },
+          {
+            "id": "h07",
+            "false_pos": [
+              "React"
+            ],
+            "false_neg": []
+          },
+          {
+            "id": "h08",
+            "false_pos": [],
+            "false_neg": [
+              "TypeScript"
+            ]
+          },
+          {
+            "id": "h09",
+            "false_pos": [
+              "OpenAI API"
+            ],
+            "false_neg": []
+          },
+          {
+            "id": "h10",
+            "false_pos": [],
+            "false_neg": [
+              "GitHub Actions"
+            ]
+          },
+          {
+            "id": "h13",
+            "false_pos": [],
+            "false_neg": [
+              "Semantic Search"
+            ]
+          },
+          {
+            "id": "h20",
+            "false_pos": [],
+            "false_neg": [
+              "Speech-to-Text"
+            ]
+          },
+          {
+            "id": "h25",
+            "false_pos": [],
+            "false_neg": [
+              "LLM Evaluation"
+            ]
+          },
+          {
+            "id": "h27",
+            "false_pos": [],
+            "false_neg": [
+              "Express.js",
+              "Node.js"
+            ]
+          },
+          {
+            "id": "h29",
+            "false_pos": [],
+            "false_neg": [
+              "A/B Testing",
+              "Statistics"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "ranking": [
+    {
+      "method": "text",
+      "ndcg_at_3": 0.909,
+      "mrr": 1.0
+    },
+    {
+      "method": "skills",
+      "ndcg_at_3": 1.0,
+      "mrr": 1.0
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+ "version": 1,
+ "note": "Synthetic, hand-written examples. Relevance labels were written before running any matcher.",
+ "jobs": {
+  "ai_engineer": "AI Engineer. Must have: Python, large language models, RAG, a vector database such as Pinecone or pgvector, LLM evaluation and FastAPI. Nice to have: LangGraph, MCP, Kubernetes, AWS.",
+  "data_engineer": "Data Engineer. Requirements: SQL, Python, Apache Spark, Airflow, Snowflake and Kafka. Preferred: dbt, Databricks, AWS.",
+  "backend_go": "Backend Engineer (Go). Requirements: Go, gRPC, PostgreSQL, Kubernetes and distributed systems experience. Nice to have: Kafka, Redis, Terraform.",
+  "ml_vision": "ML Engineer, Computer Vision. Requirements: Python, PyTorch, deep learning and computer vision. Nice to have: MLOps, Docker, SageMaker."
+ },
+ "resumes": {
+  "r_ai": "Built a RAG assistant with LangChain and LangGraph over Milvus; LLM-as-judge evals in LangSmith; FastAPI service deployed on Kubernetes; Python daily.",
+  "r_backend_ai": "Python backend engineer: FastAPI, Kafka, Redis, Docker and AWS Lambda. Side project: semantic search with OpenAI embeddings and pgvector.",
+  "r_data": "Data engineer: PySpark on Databricks, Airflow DAGs, Snowflake warehouse, dbt models, SQL and Kafka streaming.",
+  "r_go": "Go engineer: gRPC microservices, PostgreSQL, Kubernetes and Helm, Terraform on GCP, Redis caching; distributed systems.",
+  "r_cv": "PhD researcher: PyTorch, deep learning for computer vision (object detection), NumPy and Python; some Docker.",
+  "r_frontend": "Frontend engineer: React, Next.js, TypeScript and GraphQL; collaborated with AI, data and backend engineering teams on dashboards for machine-learning model pipelines.",
+  "r_buzzwords": "Passionate engineer interested in AI engineering, data engineering, backend engineering, computer vision, distributed teams and cloud. Eager to learn models, pipelines and systems.",
+  "r_classic_ml": "Classical ML: scikit-learn, XGBoost, pandas, statistics and A/B testing; SQL and Python."
+ },
+ "relevance": {
+  "ai_engineer": {
+   "r_ai": 2,
+   "r_backend_ai": 1
+  },
+  "data_engineer": {
+   "r_data": 2,
+   "r_backend_ai": 1,
+   "r_classic_ml": 1
+  },
+  "backend_go": {
+   "r_go": 2,
+   "r_backend_ai": 1
+  },
+  "ml_vision": {
+   "r_cv": 2,
+   "r_classic_ml": 1
+  }
+ }
+}

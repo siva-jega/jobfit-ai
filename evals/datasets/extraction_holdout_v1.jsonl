@@ -1,0 +1,30 @@
+{"id": "h01", "text": "Shipped a customer-support copilot on top of ChatGPT and a vector store; retrieval quality monitored with offline evaluations.", "gold": ["LLM Evaluation", "OpenAI API"]}
+{"id": "h02", "text": "Hands-on with EKS and GKE clusters, Helm, and Argo CD.", "gold": ["AWS", "GCP", "Helm", "Kubernetes"]}
+{"id": "h03", "text": "Fine-tuned BERT for intent classification with the transformers library and evaluated with precision/recall.", "gold": ["Fine-tuning", "Hugging Face Transformers"]}
+{"id": "h04", "text": "Strong SQL (Postgres 15, SQL Server) and Python 3.12.", "gold": ["PostgreSQL", "Python", "SQL"]}
+{"id": "h05", "text": "Prototyped agents that call internal APIs via tool-use, orchestrated with LangGraph and served behind FastAPI.", "gold": ["AI Agents", "FastAPI", "Function Calling", "LangGraph"]}
+{"id": "h06", "text": "Migrated batch jobs from cron to Apache Airflow on Kubernetes, writing DAGs in Python.", "gold": ["Airflow", "Kubernetes", "Python"]}
+{"id": "h07", "text": "Built a React Native app backed by Firebase.", "gold": []}
+{"id": "h08", "text": "Comfortable with TS and modern JS tooling (Vite, ESLint).", "gold": ["JavaScript", "TypeScript"]}
+{"id": "h09", "text": "Deployed open-weight models (Llama 3, Mistral) with vLLM and exposed an OpenAI-compatible endpoint.", "gold": ["vLLM"]}
+{"id": "h10", "text": "Wrote integration tests in pytest and set up GH Actions to run them on every PR.", "gold": ["GitHub Actions", "pytest"]}
+{"id": "h11", "text": "Event-driven architecture with Kafka topics, consumers in Go, and Avro schemas.", "gold": ["Apache Kafka", "Go"]}
+{"id": "h12", "text": "Experience with Amazon Web Services: EC2, S3 buckets, IAM, and CloudFormation.", "gold": ["AWS", "Amazon S3"]}
+{"id": "h13", "text": "Built semantic retrieval over Confluence pages with OpenSearch k-NN and Cohere embeddings.", "gold": ["Embeddings", "OpenSearch", "Semantic Search"]}
+{"id": "h14", "text": "Data pipelines in Spark Structured Streaming feeding a Delta Lake on Databricks.", "gold": ["Apache Spark", "Databricks", "ETL"]}
+{"id": "h15", "text": "Applied large-language-model techniques such as chain-of-thought prompting and few-shot examples.", "gold": ["Large Language Models", "Prompt Engineering"]}
+{"id": "h16", "text": "Observability via Langfuse and OpenTelemetry traces exported to Grafana Tempo.", "gold": ["Grafana", "Langfuse", "OpenTelemetry"]}
+{"id": "h17", "text": "Kubeflow pipelines and model registry in MLflow for our ML platform team.", "gold": ["MLflow", "Machine Learning"]}
+{"id": "h18", "text": "We value people who can go deep, react calmly under pressure, and rest when needed.", "gold": []}
+{"id": "h19", "text": "Used pgvector inside our existing Postgres to avoid running a separate vector DB.", "gold": ["PostgreSQL", "pgvector"]}
+{"id": "h20", "text": "Speech pipeline: Deepgram for transcription, ElevenLabs for TTS, Twilio for telephony.", "gold": ["Speech-to-Text", "Text-to-Speech"]}
+{"id": "h21", "text": "Built Slack and Notion integrations exposed as MCP tools for Claude Desktop.", "gold": ["Anthropic Claude", "Model Context Protocol"]}
+{"id": "h22", "text": "Trained gradient boosted trees (LightGBM) and logistic regression baselines in scikit-learn.", "gold": ["LightGBM", "scikit-learn"]}
+{"id": "h23", "text": "Wrote Terraform modules for Azure resources and Ansible roles for VM configuration.", "gold": ["Ansible", "Azure", "Terraform"]}
+{"id": "h24", "text": "Comfortable with Redis Streams, RabbitMQ, and SQS for async processing.", "gold": ["AWS", "Amazon SQS", "RabbitMQ", "Redis"]}
+{"id": "h25", "text": "Evaluated the RAG system with RAGAS and a 150-question golden set; hallucinations dropped after adding a reranker.", "gold": ["LLM Evaluation", "RAGAS", "Reranking", "Retrieval-Augmented Generation"]}
+{"id": "h26", "text": "Java 17 with Spring, plus Kotlin for Android.", "gold": ["Java"]}
+{"id": "h27", "text": "Built a Chrome extension in JavaScript and a Node backend on Express.", "gold": ["Express.js", "JavaScript", "Node.js"]}
+{"id": "h28", "text": "Deep familiarity with transformers, attention, and CNNs; implemented papers in PyTorch.", "gold": ["PyTorch"]}
+{"id": "h29", "text": "Ran A/B experiments on ranking with proper statistical power analysis.", "gold": ["A/B Testing", "Statistics"]}
+{"id": "h30", "text": "Docker-first dev environment; services on ECS Fargate behind an ALB; logs in CloudWatch.", "gold": ["AWS", "CloudWatch", "Docker"]}
