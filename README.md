@@ -1,15 +1,20 @@
 # JobFit
 
+[![ci](https://github.com/siva-jega/jobfit-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/siva-jega/jobfit-ai/actions/workflows/ci.yml)
+![Python](https://img.shields.io/badge/python-3.11%2B-blue)
+![MCP server](https://img.shields.io/badge/MCP-server-8A2BE2)
+![License: MIT](https://img.shields.io/badge/license-MIT-green)
+
 **Resume-to-job matching that explains itself.** JobFit extracts skills from a resume and a job description, scores the fit, and shows exactly which must-haves are matched, substitutable or missing. It runs as a CLI, a FastAPI service, and an **MCP server** that Claude Desktop or any MCP-capable agent can call as tools.
 
 Every extractor is measured against hand-labeled data, including a held-out set that was never used for tuning.
 
 ```text
-$ jobfit match my_resume.pdf job.txt
-Fit score: 46.4/100 (skills 52%, text 12%)
-Matched: AWS, FastAPI, Kubernetes, Large Language Models, PostgreSQL, Python
-Close substitutes: LangChain for LangGraph
-Missing must-haves: LLM Evaluation, Pinecone, Retrieval-Augmented Generation, pgvector
+$ jobfit match examples/resume.txt examples/job.txt
+Fit score: 52.8/100 (skills 57%, text 28%)
+Matched: AWS, Docker, FastAPI, Kubernetes, Large Language Models, PostgreSQL, Python
+Close substitutes: LangChain for LangGraph, Milvus for Pinecone, Milvus for pgvector
+Missing must-haves: AI Agents, LLM Evaluation, Retrieval-Augmented Generation, Semantic Search
 Missing nice-to-haves: Model Context Protocol
 ```
 
@@ -75,7 +80,7 @@ python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\
 pip install -e ".[dev,embeddings]"
 
 jobfit extract "Built RAG on k8s with Postgres and LangGraph"
-jobfit match resume.pdf job.txt            # files or quoted strings
+jobfit match examples/resume.txt examples/job.txt   # PDF, DOCX, text files or quoted strings
 jobfit eval                                # dictionary vs lexical on both splits
 jobfit serve                               # http://127.0.0.1:8000/docs
 ```
@@ -138,6 +143,7 @@ src/jobfit/
   api.py  cli.py  mcp_server.py
 evals/datasets/        extraction_v1 (dev), extraction_holdout_v1, matching_v1
 tests/                 31 tests; CI gates on holdout F1
+examples/              sample resume and job description used in this README
 ```
 
 ## Testing and CI
