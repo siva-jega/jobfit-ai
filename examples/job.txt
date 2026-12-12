@@ -1,0 +1,16 @@
+AI Engineer — Customer Experience Platform
+
+We are building agentic assistants that resolve customer requests end to end.
+
+Requirements:
+- 2+ years of Python and FastAPI
+- Experience with Large Language Models and Retrieval-Augmented Generation
+- LangGraph for agent orchestration
+- Pinecone or pgvector for vector search
+- PostgreSQL, Docker and Kubernetes
+- LLM evaluation: building offline evals and regression gates
+
+Nice to have:
+- Model Context Protocol (MCP)
+- AWS
+- Experience with streaming responses (SSE)

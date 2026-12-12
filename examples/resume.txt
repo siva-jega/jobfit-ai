@@ -1,0 +1,16 @@
+Alex Rivera — Backend / AI Engineer
+
+Summary
+Backend engineer who builds LLM-powered services in Python. Comfortable owning an API from design to deployment.
+
+Skills
+Python, FastAPI, PostgreSQL, Redis, Docker, k8s, AWS (Lambda, S3), LangChain, Milvus, GitHub Actions
+
+Experience
+Software Engineer, Acme Retail (2023–2025)
+- Built a FastAPI service that answers customer questions with an LLM over a Milvus vector index.
+- Containerised services with Docker and deployed them to Kubernetes on AWS.
+- Added PostgreSQL-backed conversation history and Redis caching, cutting p95 latency by 40%.
+
+Projects
+- Support chatbot: LangChain agent with tool calling for order lookups.
