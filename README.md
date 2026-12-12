@@ -1,5 +1,7 @@
 # JobFit
 
+[Explore all 32 sample matches in your browser](https://siva-jega.github.io/portfolio/demos/jobfit.html) · [Read the evaluation](evals/results/latest.md)
+
 [![ci](https://github.com/siva-jega/jobfit-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/siva-jega/jobfit-ai/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.11%2B-blue)
 ![MCP server](https://img.shields.io/badge/MCP-server-8A2BE2)
@@ -7,10 +9,10 @@
 
 **Resume-to-job matching that explains itself.** JobFit extracts skills from a resume and a job description, scores the fit, and shows exactly which must-haves are matched, substitutable or missing. It runs as a CLI, a FastAPI service, and an **MCP server** that Claude Desktop or any MCP-capable agent can call as tools.
 
-Every extractor is measured against hand-labeled data, including a held-out set that was never used for tuning.
+The dictionary and lexical extractors are evaluated on hand-labeled examples, including a held-out split. LLM evaluation is optional and requires a configured model.
 
 ```text
-$ jobfit match examples/resume.txt examples/job.txt
+$ JOBFIT_EMBEDDINGS=tfidf jobfit match examples/resume.txt examples/job.txt
 Fit score: 52.8/100 (skills 57%, text 28%)
 Matched: AWS, Docker, FastAPI, Kubernetes, Large Language Models, PostgreSQL, Python
 Close substitutes: LangChain for LangGraph, Milvus for Pinecone, Milvus for pgvector
